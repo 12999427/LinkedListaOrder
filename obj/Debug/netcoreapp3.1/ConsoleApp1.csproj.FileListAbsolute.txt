@@ -1,0 +1,14 @@
+G:\Il mio Drive\scuola 2022_2023\4BII\ADT\Nuova cartella\ConsoleApp1\bin\Debug\netcoreapp3.1\ConsoleApp1.exe
+G:\Il mio Drive\scuola 2022_2023\4BII\ADT\Nuova cartella\ConsoleApp1\bin\Debug\netcoreapp3.1\ConsoleApp1.deps.json
+G:\Il mio Drive\scuola 2022_2023\4BII\ADT\Nuova cartella\ConsoleApp1\bin\Debug\netcoreapp3.1\ConsoleApp1.runtimeconfig.json
+G:\Il mio Drive\scuola 2022_2023\4BII\ADT\Nuova cartella\ConsoleApp1\bin\Debug\netcoreapp3.1\ConsoleApp1.runtimeconfig.dev.json
+G:\Il mio Drive\scuola 2022_2023\4BII\ADT\Nuova cartella\ConsoleApp1\bin\Debug\netcoreapp3.1\ConsoleApp1.dll
+G:\Il mio Drive\scuola 2022_2023\4BII\ADT\Nuova cartella\ConsoleApp1\bin\Debug\netcoreapp3.1\ConsoleApp1.pdb
+G:\Il mio Drive\scuola 2022_2023\4BII\ADT\Nuova cartella\ConsoleApp1\obj\Debug\netcoreapp3.1\ConsoleApp1.csproj.AssemblyReference.cache
+G:\Il mio Drive\scuola 2022_2023\4BII\ADT\Nuova cartella\ConsoleApp1\obj\Debug\netcoreapp3.1\ConsoleApp1.GeneratedMSBuildEditorConfig.editorconfig
+G:\Il mio Drive\scuola 2022_2023\4BII\ADT\Nuova cartella\ConsoleApp1\obj\Debug\netcoreapp3.1\ConsoleApp1.AssemblyInfoInputs.cache
+G:\Il mio Drive\scuola 2022_2023\4BII\ADT\Nuova cartella\ConsoleApp1\obj\Debug\netcoreapp3.1\ConsoleApp1.AssemblyInfo.cs
+G:\Il mio Drive\scuola 2022_2023\4BII\ADT\Nuova cartella\ConsoleApp1\obj\Debug\netcoreapp3.1\ConsoleApp1.csproj.CoreCompileInputs.cache
+G:\Il mio Drive\scuola 2022_2023\4BII\ADT\Nuova cartella\ConsoleApp1\obj\Debug\netcoreapp3.1\ConsoleApp1.dll
+G:\Il mio Drive\scuola 2022_2023\4BII\ADT\Nuova cartella\ConsoleApp1\obj\Debug\netcoreapp3.1\ConsoleApp1.pdb
+G:\Il mio Drive\scuola 2022_2023\4BII\ADT\Nuova cartella\ConsoleApp1\obj\Debug\netcoreapp3.1\ConsoleApp1.genruntimeconfig.cache

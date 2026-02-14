@@ -1,0 +1,99 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\enric\\OneDrive\\Desktop\\20252026\\classe_4BII\\ListSemplice\\ListSemplice\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2C630960-C72D-47F8-A77B-CC169B0088B9}|ConsoleApp1.csproj|c:\\users\\enric\\onedrive\\desktop\\20252026\\classe_4bii\\listsemplice\\listsemplice\\clinkedlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C630960-C72D-47F8-A77B-CC169B0088B9}|ConsoleApp1.csproj|solutionrelative:clinkedlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C630960-C72D-47F8-A77B-CC169B0088B9}|ConsoleApp1.csproj|c:\\users\\enric\\onedrive\\desktop\\20252026\\classe_4bii\\listsemplice\\listsemplice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C630960-C72D-47F8-A77B-CC169B0088B9}|ConsoleApp1.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C630960-C72D-47F8-A77B-CC169B0088B9}|ConsoleApp1.csproj|c:\\users\\enric\\onedrive\\desktop\\20252026\\classe_4bii\\listsemplice\\listsemplice\\cnodo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C630960-C72D-47F8-A77B-CC169B0088B9}|ConsoleApp1.csproj|solutionrelative:cnodo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C630960-C72D-47F8-A77B-CC169B0088B9}|ConsoleApp1.csproj|c:\\users\\enric\\onedrive\\desktop\\20252026\\classe_4bii\\listsemplice\\listsemplice\\imylist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C630960-C72D-47F8-A77B-CC169B0088B9}|ConsoleApp1.csproj|solutionrelative:imylist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\enric\\OneDrive\\Desktop\\20252026\\classe_4BII\\ListSemplice\\ListSemplice\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\enric\\OneDrive\\Desktop\\20252026\\classe_4BII\\ListSemplice\\ListSemplice\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwB4AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:24:27.795Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CLinkedList.cs",
+              "DocumentMoniker": "C:\\Users\\enric\\OneDrive\\Desktop\\20252026\\classe_4BII\\ListSemplice\\ListSemplice\\CLinkedList.cs",
+              "RelativeDocumentMoniker": "CLinkedList.cs",
+              "ToolTip": "C:\\Users\\enric\\OneDrive\\Desktop\\20252026\\classe_4BII\\ListSemplice\\ListSemplice\\CLinkedList.cs*",
+              "RelativeToolTip": "CLinkedList.cs*",
+              "ViewState": "AgIAABEAAAAAAAAAAAA3wBoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T10:45:40.289Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IMyList.cs",
+              "DocumentMoniker": "C:\\Users\\enric\\OneDrive\\Desktop\\20252026\\classe_4BII\\ListSemplice\\ListSemplice\\IMyList.cs",
+              "RelativeDocumentMoniker": "IMyList.cs",
+              "ToolTip": "C:\\Users\\enric\\OneDrive\\Desktop\\20252026\\classe_4BII\\ListSemplice\\ListSemplice\\IMyList.cs",
+              "RelativeToolTip": "IMyList.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAzwBMAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T10:45:40.387Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CNodo.cs",
+              "DocumentMoniker": "C:\\Users\\enric\\OneDrive\\Desktop\\20252026\\classe_4BII\\ListSemplice\\ListSemplice\\CNodo.cs",
+              "RelativeDocumentMoniker": "CNodo.cs",
+              "ToolTip": "C:\\Users\\enric\\OneDrive\\Desktop\\20252026\\classe_4BII\\ListSemplice\\ListSemplice\\CNodo.cs",
+              "RelativeToolTip": "CNodo.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAkAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T10:45:40.391Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
